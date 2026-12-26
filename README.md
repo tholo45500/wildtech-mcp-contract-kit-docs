@@ -42,6 +42,9 @@ Le Kit compare deux captures de contrats d’outils MCP et signale les ruptures 
 - [Connect](https://wildtechstudio.gumroad.com/l/qmtcce) — free local event adapter; native Rust edition available alongside the original Python edition and demonstration.
 - [Mission Ledger](https://wildtechstudio.gumroad.com/l/kbtmni) — native Rust cost ledger available alongside the original Python edition (€2.99 before applicable tax).
 
-The native Linux x86_64 builds were checked independently on synthetic fixtures, including output-failure handling and client extraction. For Ledger, SQLite 3.46.1 was tested; both native builds require glibc ABI ≥ 2.34. Individual internal evaluation license, not a production or universal compatibility qualification.
+- [Replay](https://wildtechstudio.gumroad.com/l/nkqctt) — native Rust offline log inspector, with hardened optional Python compatibility in the new ZIP (€2.99 before applicable tax).
+- [Watchdog](https://wildtechstudio.gumroad.com/l/tlwuio) — native Rust mission monitor; for Python demos/tests use `python3 -IB`, never `-O` (€2.99 before applicable tax).
 
-Les éditions Rust de Connect et Mission Ledger sont disponibles. Les versions Python d’origine restent accessibles pendant la transition. Les tests indépendants ont porté sur des données fictives et un périmètre Linux x86_64 documenté ; aucune garantie de production. Les autres outils conservent leurs versions actuelles.
+The native Linux x86_64 builds were checked independently on synthetic fixtures, including output-failure handling and client extraction. For Ledger and Watchdog, SQLite 3.46.1 was tested; all four native builds require glibc ABI ≥ 2.34. Individual internal evaluation license, not a production or universal compatibility qualification.
+
+Les éditions Rust de Connect, Mission Ledger, Replay et Watchdog sont disponibles. Les versions Python d’origine restent accessibles pendant la transition. Les tests indépendants ont porté sur des données fictives et un périmètre Linux x86_64 documenté ; aucune garantie de production. Les autres outils conservent leurs versions actuelles.
