@@ -15,7 +15,7 @@ This repository is the public documentation and demonstration for Wildtech Studi
 
 **Qualified target:** Linux x86_64, Node.js 24, MCP stdio 2025-11-25 only. This is a declared subset of MCP/JSON Schema, not a general schema validator or security sandbox. Other operating systems and protocol versions have not been qualified.
 
-CI exit codes: 0 compatible within the declared subset; 1 potential break; 2 human review; 3 error. Block automatic promotion for both 1 and 2.
+CI exit codes: 0 compatible within the declared subset; 1 potential break; 2 human review; 3 error; 120 failed or partial output in the corrected edition. Block automatic promotion on any nonzero code or absent/incomplete output.
 
 ## Demo
 
@@ -45,6 +45,10 @@ Le Kit compare deux captures de contrats d’outils MCP et signale les ruptures 
 - [Replay](https://wildtechstudio.gumroad.com/l/nkqctt) — native Rust offline log inspector, with hardened optional Python compatibility in the new ZIP (€2.99 before applicable tax).
 - [Watchdog](https://wildtechstudio.gumroad.com/l/tlwuio) — native Rust mission monitor; for Python demos/tests use `python3 -IB`, never `-O` (€2.99 before applicable tax).
 
-The native Linux x86_64 builds were checked independently on synthetic fixtures, including output-failure handling and client extraction. For Ledger and Watchdog, SQLite 3.46.1 was tested; all four native builds require glibc ABI ≥ 2.34. Individual internal evaluation license, not a production or universal compatibility qualification.
+- [Checkpoint](https://wildtechstudio.gumroad.com/l/usllnk) — native Rust local recovery ledger, client v2 (€2.99 before applicable tax).
+- [MCP Contract Kit](https://wildtechstudio.gumroad.com/l/sjsiee) — hybrid client v2, corrected Node.js default and optional native Rust. Optional native capture requires glibc ≥ 2.39 and exact local ICU 78.3 (not included); no untrusted executables.
+- [Complete Pack](https://wildtechstudio.gumroad.com/l/eklkck) — all five paid tools plus free Connect (€9.99 before applicable tax). Toolkit Demo v5 is available with Connect.
 
-Les éditions Rust de Connect, Mission Ledger, Replay et Watchdog sont disponibles. Les versions Python d’origine restent accessibles pendant la transition. Les tests indépendants ont porté sur des données fictives et un périmètre Linux x86_64 documenté ; aucune garantie de production. Les autres outils conservent leurs versions actuelles.
+The native Linux x86_64 builds were checked independently on synthetic fixtures, including output-failure handling and client extraction. For Ledger, Watchdog and Checkpoint, SQLite 3.46.1 was tested. The five native utilities require glibc ABI ≥ 2.34; the optional Contract Kit native executable requires ≥ 2.39. Individual internal evaluation license, not a production or universal compatibility qualification.
+
+Les éditions Rust de Connect, Mission Ledger, Replay, Watchdog et Checkpoint sont disponibles, ainsi que Contract Kit hybride v2 (Node corrigé par défaut, Rust en option) et la démo v5. Les versions Python d’origine restent accessibles pendant la transition. Les tests indépendants ont porté sur des données fictives et un périmètre Linux x86_64 documenté ; aucune garantie de production. Utiliser les nouveaux ZIP, notamment Watchdog v3, Checkpoint v2, Contract Kit hybride v2 et la démo v5. Les anciennes archives sont historiques : ne pas exécuter l’ancienne distribution Node (erreur de sortie pouvant passer pour un succès).
