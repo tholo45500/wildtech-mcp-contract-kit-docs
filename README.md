@@ -35,3 +35,13 @@ Le Kit compare deux captures de contrats d’outils MCP et signale les ruptures 
 [Disponible sur Gumroad](https://wildtechstudio.gumroad.com/l/sjsiee) : 2,99 € HT, taxes applicables calculées au moment de la commande. Le montant total applicable est indiqué avant confirmation du paiement.
 
 **Ce dépôt contient uniquement les documents et démonstrations. Ni moteur, ni archive client payante, ni données NEXUS ne sont inclus.**
+
+
+## Wildtech Toolkit — native Rust updates
+
+- [Connect](https://wildtechstudio.gumroad.com/l/qmtcce) — free local event adapter; native Rust edition available alongside the original Python edition and demonstration.
+- [Mission Ledger](https://wildtechstudio.gumroad.com/l/kbtmni) — native Rust cost ledger available alongside the original Python edition (€2.99 before applicable tax).
+
+The native Linux x86_64 builds were checked independently on synthetic fixtures, including output-failure handling and client extraction. For Ledger, SQLite 3.46.1 was tested; both native builds require glibc ABI ≥ 2.34. Individual internal evaluation license, not a production or universal compatibility qualification.
+
+Les éditions Rust de Connect et Mission Ledger sont disponibles. Les versions Python d’origine restent accessibles pendant la transition. Les tests indépendants ont porté sur des données fictives et un périmètre Linux x86_64 documenté ; aucune garantie de production. Les autres outils conservent leurs versions actuelles.
