@@ -4,6 +4,8 @@
 
 This repository is the public documentation and demonstration for Wildtech Studio’s MCP Contract Kit 1.0.0. The customer software is distributed separately.
 
+**Start here for free / Commencer gratuitement :** [Read the bilingual mission-recovery walkthrough](mission-recovery-demo.md) — actual synthetic run: lost response, ambiguous receipt, then seven unique records and two detected duplicates. [Download Connect + v5 demo](https://wildtechstudio.gumroad.com/l/qmtcce?utm_source=github&utm_medium=readme&utm_campaign=mission_recovery). Full reproduction additionally requires Replay and Checkpoint.
+
 [Buy MCP Contract Kit on Gumroad](https://wildtechstudio.gumroad.com/l/sjsiee) · [Wildtech Studio showcase](https://wildtech-studio-preview.tholo45500.workers.dev/)
 
 ## What it does
