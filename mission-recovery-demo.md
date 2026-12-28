@@ -1,6 +1,22 @@
 # Recovering an interrupted AI agent mission — a reproducible local walkthrough
 
-[Start free: Wildtech Connect + Toolkit Demo v5](https://wildtechstudio.gumroad.com/l/qmtcce?utm_source=github&utm_medium=docs&utm_campaign=mission_recovery). This walkthrough is free to read; running the full workflow also requires the separate Replay and Checkpoint customer ZIPs.
+## Start free / Commencer gratuitement — Connect only
+
+[Download Connect for free / Télécharger Connect gratuitement](https://wildtechstudio.gumroad.com/l/qmtcce?utm_source=github&utm_medium=docs&utm_campaign=mission_recovery). No other purchase is required for this standalone test. Compare the Rust customer ZIP SHA-256 with the archive hash below, extract into a fresh private directory and run from its root on Linux x86_64 (glibc ≥ 2.34):
+
+```sh
+set -eu
+umask 077
+sha256sum -c SHA256SUMS
+chmod u+x bin/wildtech-connect demo.sh
+./demo.sh
+```
+
+Actual re-run on 28 December 2026 (Linux x86_64, glibc 2.41): 53/53 manifest entries verified; five fictional events; exact reference SHA-256 `6f6022b4487f78127b83c24f173e02a4988f5a99c026b6e2460ec432938184e5`; exit 0. Archive SHA-256: `b02e12fbc7992342d748717aa9142b3cabfae943fa9233ceb91ae58db7da00eb`. Python is not needed for this native test (only for the optional coverage checker). No external mission action, business verdict or upstream completeness claim; the test does not qualify production or prove network isolation.
+
+**FR :** vérifie l’empreinte du ZIP Rust de Connect, puis extrais-le dans un dossier privé neuf. Les commandes ci-dessus vérifient son manifeste et la démonstration autonome : cinq événements fictifs, empreinte exacte, aucun autre outil à acheter. Pas de Python pour ce test natif (Linux x86_64/glibc ≥ 2.34). Ce résultat n’est ni une garantie métier, ni une qualification de production.
+
+**Optional second walkthrough / Deuxième démo facultative :** The sections below demonstrate the full synthetic recovery workflow. Reading is free, but reproducing the **full Toolkit Demo v5** additionally requires the separately supplied paid Replay and Checkpoint customer ZIPs. Ce parcours complet n’est pas nécessaire pour le test gratuit Connect seul.
 
 ## Why it matters
 A worker records intent and loses its response. Retrying blindly can duplicate an unknown external effect. An absent receipt is not evidence that the effect never happened.
@@ -46,6 +62,6 @@ The script verifies archive, manifest and executable hashes. Exit 120 is an outp
 ## Français — une reprise prudente après interruption
 Le test fictif ci-dessus a été réellement rejoué en réseau isolé. Après perte de la réponse, refaire begin renvoie 3 : aucune nouvelle admission locale. Le rapport reste AMBIGUOUS (6 événements) tant qu'un reçu n'est pas déclaré. Après déclaration du reçu, COMPLETE (7 événements) décrit uniquement les preuves fournies. Le rejeu détecte deux doublons, sans ajouter d'événement. Un résultat manquant ou contradictoire reste INCOMPLETE ou INVALID. Ce n'est pas une garantie d'exécution unique d'une action réelle.
 
-[Connect gratuit + démonstration v5](https://wildtechstudio.gumroad.com/l/qmtcce?utm_source=github&utm_medium=docs&utm_campaign=mission_recovery) · [Pack complet](https://wildtechstudio.gumroad.com/l/eklkck?utm_source=github&utm_medium=docs&utm_campaign=mission_recovery) · [Vitrine](https://wildtech-studio-preview.tholo45500.workers.dev/) · [Support FR/EN](https://github.com/tholo45500/wildtech-mcp-contract-kit-docs/issues).
+[Connect gratuit — essai autonome inclus](https://wildtechstudio.gumroad.com/l/qmtcce?utm_source=github&utm_medium=docs&utm_campaign=mission_recovery) · [Pack complet](https://wildtechstudio.gumroad.com/l/eklkck?utm_source=github&utm_medium=docs&utm_campaign=mission_recovery) · [Vitrine](https://wildtech-studio-preview.tholo45500.workers.dev/) · [Support FR/EN](https://github.com/tholo45500/wildtech-mcp-contract-kit-docs/issues).
 
 Only public synthetic evidence is included. No customer engine, private orchestration data, or sensitive logs are published.
