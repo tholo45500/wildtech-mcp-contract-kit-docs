@@ -4,7 +4,23 @@
 
 This repository is the public documentation and demonstration for Wildtech Studio’s MCP Contract Kit 1.0.0. The customer software is distributed separately.
 
-**Start here for free / Commencer gratuitement :** [Read the bilingual mission-recovery walkthrough](mission-recovery-demo.md) — actual synthetic run: lost response, ambiguous receipt, then seven unique records and two detected duplicates. [Download Connect + v5 demo](https://wildtechstudio.gumroad.com/l/qmtcce?utm_source=github&utm_medium=readme&utm_campaign=mission_recovery). Full reproduction additionally requires Replay and Checkpoint.
+## Start free / Commencer gratuitement — Connect only
+
+[Download Connect for free / Télécharger Connect gratuitement](https://wildtechstudio.gumroad.com/l/qmtcce?utm_source=github&utm_medium=readme&utm_campaign=mission_recovery). No other purchase is required for this standalone test. Compare the Rust customer ZIP SHA-256 with the archive hash below, extract into a fresh private directory and run from its root on Linux x86_64 (glibc ≥ 2.34):
+
+```sh
+set -eu
+umask 077
+sha256sum -c SHA256SUMS
+chmod u+x bin/wildtech-connect demo.sh
+./demo.sh
+```
+
+Actual re-run on 28 December 2026 (Linux x86_64, glibc 2.41): 53/53 manifest entries verified; five fictional events; exact reference SHA-256 `6f6022b4487f78127b83c24f173e02a4988f5a99c026b6e2460ec432938184e5`; exit 0. Archive SHA-256: `b02e12fbc7992342d748717aa9142b3cabfae943fa9233ceb91ae58db7da00eb`. Python is not needed for this native test (only for the optional coverage checker). No external mission action, business verdict or upstream completeness claim; the test does not qualify production or prove network isolation.
+
+**FR :** vérifie l’empreinte du ZIP Rust de Connect, puis extrais-le dans un dossier privé neuf. Les commandes ci-dessus vérifient son manifeste et la démonstration autonome : cinq événements fictifs, empreinte exacte, aucun autre outil à acheter. Pas de Python pour ce test natif (Linux x86_64/glibc ≥ 2.34). Ce résultat n’est ni une garantie métier, ni une qualification de production.
+
+**Optional second walkthrough / Deuxième démo facultative :** [read the bilingual mission-recovery walkthrough](mission-recovery-demo.md). Reading is free, but reproducing the **full Toolkit Demo v5** additionally requires the separately supplied paid Replay and Checkpoint customer ZIPs. Ce parcours complet n’est pas nécessaire pour le test gratuit Connect seul.
 
 [Buy MCP Contract Kit on Gumroad](https://wildtechstudio.gumroad.com/l/sjsiee) · [Wildtech Studio showcase](https://wildtech-studio-preview.tholo45500.workers.dev/)
 
