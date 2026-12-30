@@ -1,4 +1,6 @@
-# Wildtech Studio — MCP Contract Kit
+# WildBionix Studio — MCP Contract Kit
+
+**Previously WildTech Studio / Anciennement WildTech Studio.** Existing project and download links, technical names and customer licenses remain unchanged.
 
 **Update MCP servers without unexpectedly breaking agents.**
 
