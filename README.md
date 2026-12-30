@@ -4,7 +4,15 @@
 
 **Update MCP servers without unexpectedly breaking agents.**
 
-This repository is the public documentation and demonstration for Wildtech Studio’s MCP Contract Kit 1.0.0. The customer software is distributed separately.
+This repository is the public documentation and demonstration for WildBionix Studio’s MCP Contract Kit 1.0.0. The customer software is distributed separately.
+
+## See a breaking change in seconds / Voir une rupture en quelques secondes
+
+An existing caller sends a query without `namespace`. The updated contract makes it mandatory, so the same input no longer matches. The free synthetic report also distinguishes a harmless description edit from a contract break. This is a declared local MCP stdio subset, not a universal compatibility guarantee.
+
+Un appel existant omet `namespace` : le nouveau contrat l'exige, et cet appel ne respecte plus le contrat. Le rapport fictif gratuit distingue aussi une modification descriptive d'une rupture.
+
+[Read the free English report](https://wildtech-studio-preview.tholo45500.workers.dev/demo-en) · [Lire le rapport français](https://wildtech-studio-preview.tholo45500.workers.dev/demo-fr) · [MCP Contract Kit — €2.99 before tax](https://wildtechstudio.gumroad.com/l/sjsiee?utm_source=github&utm_medium=readme&utm_campaign=mcp_contract_kit)
 
 ## Start free / Commencer gratuitement — Connect only
 
@@ -24,7 +32,7 @@ Actual re-run on 28 December 2026 (Linux x86_64, glibc 2.41): 53/53 manifest ent
 
 **Optional second walkthrough / Deuxième démo facultative :** [read the bilingual mission-recovery walkthrough](mission-recovery-demo.md). Reading is free, but reproducing the **full Toolkit Demo v5** additionally requires the separately supplied paid Replay and Checkpoint customer ZIPs. Ce parcours complet n’est pas nécessaire pour le test gratuit Connect seul.
 
-[Buy MCP Contract Kit on Gumroad](https://wildtechstudio.gumroad.com/l/sjsiee) · [Wildtech Studio showcase](https://wildtech-studio-preview.tholo45500.workers.dev/)
+[Buy MCP Contract Kit on Gumroad](https://wildtechstudio.gumroad.com/l/sjsiee) · [WildBionix Studio showcase](https://wildtech-studio-preview.tholo45500.workers.dev/)
 
 ## What it does
 
@@ -57,7 +65,7 @@ Le Kit compare deux captures de contrats d’outils MCP et signale les ruptures 
 **Ce dépôt contient uniquement les documents et démonstrations. Ni moteur, ni archive client payante, ni données NEXUS ne sont inclus.**
 
 
-## Wildtech Toolkit — native Rust updates
+## WildBionix Toolkit — native Rust updates
 
 - [Connect](https://wildtechstudio.gumroad.com/l/qmtcce) — free local event adapter; native Rust edition available alongside the original Python edition and demonstration.
 - [Mission Ledger](https://wildtechstudio.gumroad.com/l/kbtmni) — native Rust cost ledger available alongside the original Python edition (€2.99 before applicable tax).
